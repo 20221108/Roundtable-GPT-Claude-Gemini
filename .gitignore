@@ -1,0 +1,18 @@
+# Publish only explicitly selected project files.
+*
+!/.gitignore
+!/.gitattributes
+!/setup_hook.py
+!/providers.py
+!/picker.py
+!/hook.py
+!/council.py
+!/bar.py
+!/README.md
+!/LICENSE
+!/SECURITY.md
+!/config.example.json
+!/tests/
+!/tests/test_roundtable.py
+!/docs/
+!/docs/roundtable.svg

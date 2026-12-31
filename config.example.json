@@ -1,0 +1,13 @@
+{
+  "GPT": "gpt-4.1-mini",
+  "CLAUDE": "claude-haiku-4-5",
+  "GEMINI": "gemini-2.5-flash",
+  "mode": "manual",
+  "history": 0,
+  "collab_reasoning": "high",
+  "catalog": {
+    "GPT": ["gpt-4.1-mini", "gpt-4.1"],
+    "CLAUDE": ["claude-haiku-4-5", "claude-sonnet-4-6"],
+    "GEMINI": ["gemini-2.5-flash", "gemini-2.5-pro"]
+  }
+}
